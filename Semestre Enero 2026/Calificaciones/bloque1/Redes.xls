@@ -1,0 +1,111 @@
+				<html xmlns:o="urn:schemas-microsoft-com:office:office"
+				xmlns:x="urn:schemas-microsoft-com:office:excel"
+				xmlns="http://www.w3.org/TR/REC-html40">
+
+				<head>
+				<meta http-equiv=Content-Type content="text/html; charset=us-ascii">
+				<meta name=ProgId content=Excel.Sheet>
+				<!--[if gte mso 9]><xml>
+				 <o:DocumentProperties>
+				  <o:LastAuthor>Mario Alberto Herrera Quintana</o:LastAuthor>
+				  <o:LastSaved>2005-01-02T07:46:23Z</o:LastSaved>
+				  <o:Version>10.2625</o:Version>
+				 </o:DocumentProperties>
+				 <o:OfficeDocumentSettings>
+				  <o:DownloadComponents/>
+				 </o:OfficeDocumentSettings>
+				</xml><![endif]-->
+				<style>
+				<!--table
+					{mso-displayed-decimal-separator:"\.";
+					mso-displayed-thousand-separator:"\,";}
+				@page
+					{margin:1.0in .75in 1.0in .75in;
+					mso-header-margin:.5in;
+					mso-footer-margin:.5in;}
+				tr
+					{mso-height-source:auto;}
+				col
+					{mso-width-source:auto;}
+				br
+					{mso-data-placement:same-cell;}
+				.style0
+					{mso-number-format:General;
+					text-align:general;
+					vertical-align:bottom;
+					white-space:nowrap;
+					mso-rotate:0;
+					mso-background-source:auto;
+					mso-pattern:auto;
+					color:windowtext;
+					font-size:10.0pt;
+					font-weight:400;
+					font-style:normal;
+					text-decoration:none;
+					font-family:Arial;
+					mso-generic-font-family:auto;
+					mso-font-charset:0;
+					border:none;
+					mso-protection:locked visible;
+					mso-style-name:Normal;
+					mso-style-id:0;}
+				td
+					{mso-style-parent:style0;
+					padding-top:1px;
+					padding-right:1px;
+					padding-left:1px;
+					mso-ignore:padding;
+					color:windowtext;
+					font-size:10.0pt;
+					font-weight:400;
+					font-style:normal;
+					text-decoration:none;
+					font-family:Arial;
+					mso-generic-font-family:auto;
+					mso-font-charset:0;
+					mso-number-format:General;
+					text-align:general;
+					vertical-align:bottom;
+					border:none;
+					mso-background-source:auto;
+					mso-pattern:auto;
+					mso-protection:locked visible;
+					white-space:nowrap;
+					mso-rotate:0;}
+				.xl24
+					{mso-style-parent:style0;
+					white-space:normal;}
+				-->
+				</style>
+				<!--[if gte mso 9]><xml>
+				 <x:ExcelWorkbook>
+				  <x:ExcelWorksheets>
+				   <x:ExcelWorksheet>
+					<x:Name>Mario</x:Name>
+					<x:WorksheetOptions>
+					 <x:Selected/>
+					 <x:ProtectContents>False</x:ProtectContents>
+					 <x:ProtectObjects>False</x:ProtectObjects>
+					 <x:ProtectScenarios>False</x:ProtectScenarios>
+					</x:WorksheetOptions>
+				   </x:ExcelWorksheet>
+				  </x:ExcelWorksheets>
+				  <x:WindowHeight>10005</x:WindowHeight>
+				  <x:WindowWidth>10005</x:WindowWidth>
+				  <x:WindowTopX>120</x:WindowTopX>
+				  <x:WindowTopY>135</x:WindowTopY>
+				  <x:ProtectStructure>False</x:ProtectStructure>
+				  <x:ProtectWindows>False</x:ProtectWindows>
+				 </x:ExcelWorkbook>
+				</xml><![endif]-->
+				</head>
+
+				<body link=blue vlink=purple>
+				<table x:str border=0 cellpadding=0 cellspacing=0 style='border-collapse: collapse;table-layout:fixed;'><tr><td class=xl24 width=64 >No de Control</td><td class=xl24 width=64 >Nombre Completo</td><td class=xl24 width=64 >Carrera</td></tr><tr><td class=xl24 width=64 >23120136  </td><td class=xl24 width=64 >BLANCO CASTREJON ISRAEL</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >23120121  </td><td class=xl24 width=64 >CABRERA SALVADOR JOSE ANTONIO</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >23120126  </td><td class=xl24 width=64 >CALIXTRO DE JESUS JOSE DANI</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >23120122  </td><td class=xl24 width=64 >CRUZ JIMENEZ AZAEL</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >22120206  </td><td class=xl24 width=64 >CRUZ MÓLOTL JESÚS IVÁN</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >23120127  </td><td class=xl24 width=64 >CUMO REYES GIOVANNI</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >23120139  </td><td class=xl24 width=64 >FLORES CORDOVA CRISTINA FABIOLA</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >23120143  </td><td class=xl24 width=64 >GARCIA ALLENDE SILVIA</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >23120133  </td><td class=xl24 width=64 >GARCIA MACEDA LUIS ANTONIO</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >23120130  </td><td class=xl24 width=64 >GONZALEZ SALAS JOSE LUIS</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >25220001  </td><td class=xl24 width=64 >LOPEZ GARCIA ANGEL EDUARDO</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >23120148  </td><td class=xl24 width=64 >MARIN CORREO ANGEL</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >22120190  </td><td class=xl24 width=64 >MARTINEZ CASAS ROBERTO CARLOS</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >23120125  </td><td class=xl24 width=64 >ORTEGA LOPEZ RAMON</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >23120137  </td><td class=xl24 width=64 >RAMIREZ DE LA CRUZ ESTRELLA</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >25120209  </td><td class=xl24 width=64 >RAMIREZ MEDRANO CRISTOFER FERNANDO</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >23120128  </td><td class=xl24 width=64 >REYES GARZON WENDY GUADALUPE</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >23120147  </td><td class=xl24 width=64 >RODRIGUEZ MACHUCA CRISTIAN ASTRIK</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >23120144  </td><td class=xl24 width=64 >SANCHEZ MONTALVO DIEGO GUADALUPE</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >23120129  </td><td class=xl24 width=64 >TORRES ABRIL FLOR EDITH</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >23120123  </td><td class=xl24 width=64 >VASQUEZ DOMINGUEZ CARLOS</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >23120131  </td><td class=xl24 width=64 >XINCAXTLE REYNA JUAN ANGEL</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr></table></body></html><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="">
+<head>
+<!--<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />-->
+<title>Error al Descarregar el archivo2U6.xls</title></head>
+<body><p>No se ha podido descargar el listado, comuniquese con el Administrador</p>
+</body>
+</html>

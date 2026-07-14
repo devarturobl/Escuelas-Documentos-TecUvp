@@ -1,0 +1,55 @@
+Comandos para el router
+Paso 1 Router
+enable
+config t
+ip address 192.168.10.1 255.255.255.0
+no shutdown
+exit
+exit
+wr
+
+Paso 2 agregar DHCP en Router
+config t
+ip DHCP pool VOICE
+network 192.168.10.0 255.255.255.0
+default-router 192.168.10.1
+option 150 ip 192.168.10.1  //Configura el servidor para telefonia
+exit
+exit
+wr
+
+PAso 3 Configurar el Call manager Express el servicio de telefonia en red router
+Router#config t
+Enter configuration commands, one per line.  End with CNTL/Z.
+Router(config)#telephony-service
+Router(config-telephony)#max-dn 5
+Router(config-telephony)#max-ephones 5
+Router(config-telephony)#ip source-address 192.168.10.1 port 2000
+Router(config-telephony)#auto assign 4 to 6
+Router(config-telephony)#auto assign 1 to 5
+Router(config-telephony)#
+Router(config-telephony)#exit
+Router(config)#exit
+
+Paso 4 Configurar una Vlan en switch
+Switch>enable
+Switch#config t
+Enter configuration commands, one per line.  End with CNTL/Z.
+Switch(config)#interface range fastethernet0/1-5 
+Switch(config-if-range)#switchport mode access
+Switch(config-if-range)#switchport voice vlan 1
+Switch(config-if-range)#exit
+wr
+
+Paso 5 Agregar los telefonos en el router
+config t
+ephone-dn 1
+number 54001
+exit
+
+ephone-dn 2
+number 54002
+exit
+
+
+

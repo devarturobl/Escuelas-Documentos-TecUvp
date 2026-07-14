@@ -1,0 +1,16 @@
+Variables de entorno
+Editamos el path de abajo
+buscamos nuenstro min que esta en esta ruta y creamos la variable
+C:\Program Files\mingw-w64\x86_64-8.1.0-posix-seh-rt_v6-rev0\mingw64\bin
+
+probamos en cmd poniendo c++ --version
+
+las extenciones que debemos de tener en visual code son
+c/c++
+Code Runner
+
+Configurar en el engrane las configuraciones de code runner
+Respect Shebang
+Run in Terminal
+Save all files before run
+

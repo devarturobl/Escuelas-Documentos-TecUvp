@@ -1,0 +1,29 @@
+Driver PHP
+https://s3.amazonaws.com/drivers.mongodb.org/php/index.html
+
+vamos a poner una variable de entorno hacia mongo db en el path
+C:\Program Files\MongoDB\Server\4.2\bin
+
+borramos el contenido de la carpeta data\db\*.*
+y volvemos a ejecutar mongo para que se llene
+
+vamos por el driver
+http://pecl.php.net/package/mongodb
+https://windows.php.net/downloads/pecl/releases/mongodb/1.7.2/php_mongodb-1.7.2-7.4-ts-vc15-x64.zip
+
+Extraemos y compiamos el archivo
+php_mongodb.dll
+y lo pegamos en C:\xampp\php\ext
+
+Luego modificamos el php.ini en la parte de extensiones dejamos dos enter y
+ponemos
+
+extension=php_mongodb.dll
+guardamos apagamos servidor reiniciamos y vemos el php info
+
+bajamos el composer https://getcomposer.org/download/
+
+reiniciamos
+
+despues creamos la carpeta de nuestro proyecto nos vamos a ella en el cmd
+y ponemos el codigo composer require mongodb/mongodb

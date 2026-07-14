@@ -1,0 +1,1 @@
+Select continent, count(code) as TotalPaises from country group by Continent;

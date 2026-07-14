@@ -1,0 +1,28 @@
+PHPmyAdmin
+Desde Disparadores
+CREATE TRIGGER `Trigger_insert_alumno` 
+AFTER 
+INSERT 
+ON 
+`registros` FOR EACH ROW 
+INSERT INTO registros (usuario, fecha, accion)
+VALUES (CURRENT_USER(), Now(), "Inserto usuario nuevo")
+
+Aqui registramos cuando alguien da de alta algo
+
+Procesos almacenado
+Desde rutinas
+iniciamos con un nombre
+eliminamos los parametros
+nos vamos a la definicion
+SELECT * from registros;
+Seguridad DIFINER para admin  Envoker para usuarios que solicitan
+Acceso a datos sQL -> contains sQl
+Guardamos
+CREATE PROCEDURE `Ver_Registros`() NOT DETERMINISTIC CONTAINS SQL SQL SECURITY DEFINER SELECT * from registros;
+para ejecutarlo en SQL le damos CALL Ver_Registros();
+
+Ahora vemos que se nos creo procedimientos en la base de datos
+
+Para la parte de parametros es si queremos crear funciones que manejen parametros
+por ejemplo aquellos que cumplan cierta condicion donde se integre un Where

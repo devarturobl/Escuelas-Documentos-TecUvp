@@ -1,0 +1,3 @@
+[1012/082312.885:ERROR:settings.cc(430)] Settings version is not 5
+[1012/083312.899:ERROR:directory_reader_win.cc(43)] FindFirstFile: El sistema no puede encontrar la ruta especificada. (0x3)
+[1019/082924.853:ERROR:directory_reader_win.cc(43)] FindFirstFile: El sistema no puede encontrar la ruta especificada. (0x3)

@@ -1,0 +1,1 @@
+Select count(id) as TotalNLD from city where countryCode = 'NLD';

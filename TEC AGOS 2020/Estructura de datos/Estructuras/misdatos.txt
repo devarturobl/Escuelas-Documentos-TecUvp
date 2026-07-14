@@ -1,0 +1,37 @@
+Este es el ejemplo
+de un programa que
+abre el contenido
+de un archivo.txt
+
+Manejo de Archivos en C.
+Los datos que hemos tratado hasta el momento han residido en la memoria principal. Sin embargo, las
+grandes cantidades de datos se almacenan normalmente en un dispositivo de memoria secundaria. Estas
+colecciones de datos se conocen como archivos (antiguamente ficheros).
+Un archivo es un conjunto de datos estructurados en una colección de entidades elementales o básicas
+denominadas registros que son de igual tipo y constan a su vez de diferentes entidades de nivel más bajos
+denominadas campos.
+Hay dos tipos de archivos, archivos de texto y archivos binarios. Un archivo de texto es una secuencia de
+caracteres organizadas en líneas terminadas por un carácter de nueva línea. En estos archivos se pueden
+almacenar canciones, fuentes de programas, base de datos simples, etc. Los archivos de texto se caracterizan por
+ser planos, es decir, todas las letras tienen el mismo formato y no hay palabras subrayadas, en negrita, o letras de
+distinto tamaño o ancho.
+Un archivo binario es una secuencia de bytes que tienen una correspondencia uno a uno con un dispositivo
+externo. Así que no tendrá lugar ninguna traducción de caracteres. Además, el número de bytes escritos (leídos)
+será el mismo que los encontrados en el dispositivo externo. Ejemplos de estos archivos son Fotografías, imágenes,
+texto con formatos, archivos ejecutables (aplicaciones), etc.
+En c, un archivo es un concepto lógico que puede aplicarse a muchas cosas desde archivos de disco hasta
+terminales o una impresora. Se asocia una secuencia con un archivo especifico realizando una operación de
+apertura. Una vez que el archivo está abierto, la información puede ser intercambiada entre este y el programa.
+Se puede conseguir la entrada y la salida de datos a un archivo a través del uso de la biblioteca de
+funciones; C no tiene palabras claves que realicen las operaciones de E/S. La siguiente tabla da un breve resumen
+de las funciones que se pueden utilizar. Se debe incluir la librería STDIO.H. Observe que la mayoría de las
+funciones comienzan con la letra “F”, esto es un vestigio del estándar C de Unix.
+
+Hola esto creo que si funciona
+
+Hola esto creo que si funciona
+
+Hola esto creo que si funciona
+
+Hola esto creo que si funciona
+Hola Holahhhhhhhhhhhhhhssssssssssssssss

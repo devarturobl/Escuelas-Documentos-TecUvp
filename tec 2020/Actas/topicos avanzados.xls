@@ -1,0 +1,111 @@
+				<html xmlns:o="urn:schemas-microsoft-com:office:office"
+				xmlns:x="urn:schemas-microsoft-com:office:excel"
+				xmlns="http://www.w3.org/TR/REC-html40">
+
+				<head>
+				<meta http-equiv=Content-Type content="text/html; charset=us-ascii">
+				<meta name=ProgId content=Excel.Sheet>
+				<!--[if gte mso 9]><xml>
+				 <o:DocumentProperties>
+				  <o:LastAuthor>Mario Alberto Herrera Quintana</o:LastAuthor>
+				  <o:LastSaved>2005-01-02T07:46:23Z</o:LastSaved>
+				  <o:Version>10.2625</o:Version>
+				 </o:DocumentProperties>
+				 <o:OfficeDocumentSettings>
+				  <o:DownloadComponents/>
+				 </o:OfficeDocumentSettings>
+				</xml><![endif]-->
+				<style>
+				<!--table
+					{mso-displayed-decimal-separator:"\.";
+					mso-displayed-thousand-separator:"\,";}
+				@page
+					{margin:1.0in .75in 1.0in .75in;
+					mso-header-margin:.5in;
+					mso-footer-margin:.5in;}
+				tr
+					{mso-height-source:auto;}
+				col
+					{mso-width-source:auto;}
+				br
+					{mso-data-placement:same-cell;}
+				.style0
+					{mso-number-format:General;
+					text-align:general;
+					vertical-align:bottom;
+					white-space:nowrap;
+					mso-rotate:0;
+					mso-background-source:auto;
+					mso-pattern:auto;
+					color:windowtext;
+					font-size:10.0pt;
+					font-weight:400;
+					font-style:normal;
+					text-decoration:none;
+					font-family:Arial;
+					mso-generic-font-family:auto;
+					mso-font-charset:0;
+					border:none;
+					mso-protection:locked visible;
+					mso-style-name:Normal;
+					mso-style-id:0;}
+				td
+					{mso-style-parent:style0;
+					padding-top:1px;
+					padding-right:1px;
+					padding-left:1px;
+					mso-ignore:padding;
+					color:windowtext;
+					font-size:10.0pt;
+					font-weight:400;
+					font-style:normal;
+					text-decoration:none;
+					font-family:Arial;
+					mso-generic-font-family:auto;
+					mso-font-charset:0;
+					mso-number-format:General;
+					text-align:general;
+					vertical-align:bottom;
+					border:none;
+					mso-background-source:auto;
+					mso-pattern:auto;
+					mso-protection:locked visible;
+					white-space:nowrap;
+					mso-rotate:0;}
+				.xl24
+					{mso-style-parent:style0;
+					white-space:normal;}
+				-->
+				</style>
+				<!--[if gte mso 9]><xml>
+				 <x:ExcelWorkbook>
+				  <x:ExcelWorksheets>
+				   <x:ExcelWorksheet>
+					<x:Name>Mario</x:Name>
+					<x:WorksheetOptions>
+					 <x:Selected/>
+					 <x:ProtectContents>False</x:ProtectContents>
+					 <x:ProtectObjects>False</x:ProtectObjects>
+					 <x:ProtectScenarios>False</x:ProtectScenarios>
+					</x:WorksheetOptions>
+				   </x:ExcelWorksheet>
+				  </x:ExcelWorksheets>
+				  <x:WindowHeight>10005</x:WindowHeight>
+				  <x:WindowWidth>10005</x:WindowWidth>
+				  <x:WindowTopX>120</x:WindowTopX>
+				  <x:WindowTopY>135</x:WindowTopY>
+				  <x:ProtectStructure>False</x:ProtectStructure>
+				  <x:ProtectWindows>False</x:ProtectWindows>
+				 </x:ExcelWorkbook>
+				</xml><![endif]-->
+				</head>
+
+				<body link=blue vlink=purple>
+				<table x:str border=0 cellpadding=0 cellspacing=0 style='border-collapse: collapse;table-layout:fixed;'><tr><td class=xl24 width=64 >No de Control</td><td class=xl24 width=64 >Nombre Completo</td><td class=xl24 width=64 >Carrera</td></tr><tr><td class=xl24 width=64 >18120073  </td><td class=xl24 width=64 >ALVAREZ MENDOZA RICARDO</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >18120087  </td><td class=xl24 width=64 >BOLAÑOS CASTILLO JESUS EDUARDO</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >18120080  </td><td class=xl24 width=64 >CASTRO ROMAN CARLOS AURELIO</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >18120075  </td><td class=xl24 width=64 >CRUZ MOLOTL VERONICA</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >18120099  </td><td class=xl24 width=64 >DE JESUS TECPILE RENE</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >18120078  </td><td class=xl24 width=64 >GARCIA PALACIOS SARA</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >18120092  </td><td class=xl24 width=64 >HERNANDEZ APOLINAR EDUARDO</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >18120100  </td><td class=xl24 width=64 >ISABEL BOLAÑOS SALATHIEL HARIM</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >18120084  </td><td class=xl24 width=64 >JIMENEZ CAYETANO LUIS ALEJANDRO</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >17120137  </td><td class=xl24 width=64 >LEDO AVELINO MIGUEL EDUARDO</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >18120079  </td><td class=xl24 width=64 >MARTINEZ MARTINEZ ELOY</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >18120085  </td><td class=xl24 width=64 >MARTINEZ MENDOZA JESUS ANDRES</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >17120131  </td><td class=xl24 width=64 >MARTINEZ TEHUACANERO FELIPE</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >18120096  </td><td class=xl24 width=64 >MONICO MARTINEZ PAUL</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >18120103  </td><td class=xl24 width=64 >QUIXTIANO TOLENTINO HERIBERTO</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >18120074  </td><td class=xl24 width=64 >RAYON RAMIREZ ELIZABETH</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >18120071  </td><td class=xl24 width=64 >ROMERO PACHECO JESUS</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >18120072  </td><td class=xl24 width=64 >SILVA CASTRO JESUS ANTONIO</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >18120076  </td><td class=xl24 width=64 >TOBON RAMIREZ EMMANUEL</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >18120094  </td><td class=xl24 width=64 >TORRES CASTRO JESUS ARMANDO</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr><tr><td class=xl24 width=64 >18120091  </td><td class=xl24 width=64 >TORRES VICARIO JULIO RICARDO</td><td class=xl24 width=64 >INGENIERIA EN SISTEMAS COMPUTACIONALES</td></tr></table></body></html><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="">
+<head>
+<!--<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />-->
+<title>Error al Descarregar el archivo3U4.xls</title></head>
+<body><p>No se ha podido descargar el listado, comuniquese con el Administrador</p>
+</body>
+</html>
